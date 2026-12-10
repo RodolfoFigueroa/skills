@@ -1,0 +1,26 @@
+{
+  "github/skill/domain-modeling": {
+    "sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/domain-modeling?ref=1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
+  },
+  "github/skill/grill-with-docs": {
+    "sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/grill-with-docs?ref=1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
+  },
+  "github/skill/grilling": {
+    "sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/productivity/grilling?ref=1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
+  },
+  "github/skill/to-spec": {
+    "sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/to-spec?ref=1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
+  },
+  "github/skill/to-tickets": {
+    "sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/to-tickets?ref=1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
+  },
+  "github/skill/writing-guidelines": {
+    "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+    "raw_url": "https://api.github.com/repos/vercel-labs/agent-skills/contents/skills/writing-guidelines?ref=5a37a6329fbad3666c3207392a6a7c0110e92efb"
+  }
+}

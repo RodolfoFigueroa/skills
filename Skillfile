@@ -1,0 +1,15 @@
+# install-path  <tool-name>  <entity-type>  <path>
+install-path  shared  skill  '~/.agents/skills'
+
+# --- Skills ---
+# github  skill  [name]  <owner/repo[@ref]>  <path-or-dir>  [ref]
+
+github  skill  mattpocock/skills         skills/engineering/domain-modeling
+github  skill  mattpocock/skills         skills/engineering/grill-with-docs
+github  skill  mattpocock/skills         skills/engineering/to-spec
+github  skill  mattpocock/skills         skills/engineering/to-tickets
+github  skill  mattpocock/skills         skills/productivity/grilling
+
+github  skill  vercel-labs/agent-skills  skills/writing-guidelines
+
+local   skill  implement-ticket          skills/implement-ticket
