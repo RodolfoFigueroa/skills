@@ -1,23 +1,23 @@
 {
   "github/skill/domain-modeling": {
-    "sha": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
-    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/domain-modeling?ref=dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+    "sha": "665a2d04a818b88e57e5f535f958794134857c25",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/domain-modeling?ref=665a2d04a818b88e57e5f535f958794134857c25"
   },
   "github/skill/grill-with-docs": {
-    "sha": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
-    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/grill-with-docs?ref=dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+    "sha": "665a2d04a818b88e57e5f535f958794134857c25",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/grill-with-docs?ref=665a2d04a818b88e57e5f535f958794134857c25"
   },
   "github/skill/grilling": {
-    "sha": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
-    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/productivity/grilling?ref=dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+    "sha": "665a2d04a818b88e57e5f535f958794134857c25",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/productivity/grilling?ref=665a2d04a818b88e57e5f535f958794134857c25"
   },
   "github/skill/to-spec": {
-    "sha": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
-    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/to-spec?ref=dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+    "sha": "665a2d04a818b88e57e5f535f958794134857c25",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/to-spec?ref=665a2d04a818b88e57e5f535f958794134857c25"
   },
   "github/skill/to-tickets": {
-    "sha": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
-    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/to-tickets?ref=dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+    "sha": "665a2d04a818b88e57e5f535f958794134857c25",
+    "raw_url": "https://api.github.com/repos/mattpocock/skills/contents/skills/engineering/to-tickets?ref=665a2d04a818b88e57e5f535f958794134857c25"
   },
   "github/skill/writing-guidelines": {
     "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
